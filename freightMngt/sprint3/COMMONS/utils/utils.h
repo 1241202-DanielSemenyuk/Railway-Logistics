@@ -1,0 +1,5 @@
+#include "is_all_uppercase.h"
+#include "open_file.h"
+#include "read_file.h"
+#include "sort_array.h"
+#include "median.h"

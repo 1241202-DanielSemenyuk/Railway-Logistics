@@ -1,0 +1,1 @@
+int serial_configure(int fd);

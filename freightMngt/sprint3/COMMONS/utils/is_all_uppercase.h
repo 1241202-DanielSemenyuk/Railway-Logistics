@@ -1,0 +1,1 @@
+int is_all_uppercase(const char* str);

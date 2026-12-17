@@ -1,0 +1,1 @@
+int encrypt_data(char* in, int key, char* out);
